@@ -2,6 +2,10 @@ package com.restFullAPI.restFullAPI.model;
 
 import java.text.Normalizer.Form;
 
+import org.hibernate.annotations.Comments;
+
+
+
 
 public class ForumGetAll {
 
@@ -15,8 +19,8 @@ public class ForumGetAll {
 		this.forum = forum;
 	}
 
-	public ForumGetAll(Iterable<Forum> forum) {
+	public ForumGetAll(Iterable<Forum> list) {
 		super();
-		this.forum = forum;
+		this.forum = list;
 	}
 }

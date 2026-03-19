@@ -15,7 +15,7 @@ public class Forum {
 	private String detail;
 	private String author ;
 	private Integer love;
-	private LocalDateTime postDate;
+	private LocalDateTime date;
 	public Integer getId() {
 		return id;
 	}
@@ -40,11 +40,12 @@ public class Forum {
 	public void setLove(Integer love) {
 		this.love = love;
 	}
-	public LocalDateTime getPostDate() {
-		return postDate;
+	public LocalDateTime getDate() {
+		return date;
 	}
-	public void setPostDate(LocalDateTime postDate) {
-		this.postDate = postDate;
+	public void setDate(LocalDateTime date) {
+		this.date = date;
 	}
+	
 
 }
